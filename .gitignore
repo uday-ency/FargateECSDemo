@@ -1,0 +1,12 @@
+node_modules/
+
+Py-Scripts/mip_env
+
+# Local data and real student records/photos. Not needed for the AWS demo and must not be pushed to GitHub.
+data/
+public/assets/uploads/*
+XLS_FILES/*
+
+# Facial-recognition service: not part of the AWS demo. On this machine these files are only Git LFS
+# pointers (the real content was never downloaded), so they cannot be pushed.
+Py-Scripts/

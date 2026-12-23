@@ -1,0 +1,31 @@
+# Dependencies are installed inside the image
+node_modules
+npm-debug.log
+
+# VCS / editor / CI / infra files are not needed at runtime
+.git
+.gitignore
+.gitattributes
+.vscode
+.github
+.kiro
+infrastructure
+.dockerignore
+
+# Docs and README screenshots (~40 MB)
+README.md
+LICENSE
+images
+
+# Local MongoDB data files (~325 MB, contains real records). The demo uses a fresh database.
+data
+
+# Facial-recognition service (Flask / OpenCV). Not part of this deployment.
+Py-Scripts
+
+# Previously generated exports with real names. The app recreates these folders at runtime.
+XLS_FILES
+
+# Student photos committed to the repo. These are served publicly at /assets/uploads/<roll>.jpg,
+# so they must never be baked into an image that is exposed on the internet.
+public/assets/uploads
