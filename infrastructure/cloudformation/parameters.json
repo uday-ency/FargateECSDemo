@@ -5,11 +5,11 @@
   },
   {
     "ParameterKey": "VpcId",
-    "ParameterValue": "vpc-REPLACE_WITH_YOUR_VPC_ID"
+    "ParameterValue": "vpc-02d91c7ad0eb51967"
   },
   {
     "ParameterKey": "PublicSubnetIds",
-    "ParameterValue": "subnet-REPLACE_WITH_YOUR_PUBLIC_SUBNET_ID"
+    "ParameterValue": "subnet-0de70ced4c363679d"
   },
   {
     "ParameterKey": "AllowedCidr",
@@ -17,7 +17,7 @@
   },
   {
     "ParameterKey": "ECRRepositoryUri",
-    "ParameterValue": "REPLACE_WITH_YOUR_ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/attendance-portal-dev"
+    "ParameterValue": "508137168365.dkr.ecr.ap-south-1.amazonaws.com/attendance-portal-dev"
   },
   {
     "ParameterKey": "ImageTag",
